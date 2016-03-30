@@ -78,11 +78,10 @@
     iconset: "ion"
     mode: "dev"
   }
-  # Run script is not supported yet.
   {
     type: "button"
     icon: "terminal"
-    callback: ""
+    callback: "window:toggle-dev-tools"
     tooltip: "Toggle Developer Tools"
     mode: "dev"
   }
