@@ -78,6 +78,7 @@
     iconset: "ion"
     mode: "dev"
   }
+  # Run script is not supported yet.
   {
     type: "button"
     icon: "terminal"
