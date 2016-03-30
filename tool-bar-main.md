@@ -1,3 +1,5 @@
+## [tool-bar-main](https://atom.io/packages/tool-bar-main)
+
 **Normal**
 
 ![image](https://cloud.githubusercontent.com/assets/6136383/14066642/1ba8bde0-f48a-11e5-96e8-946ccd03513a.png)
