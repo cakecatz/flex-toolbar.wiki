@@ -1,4 +1,4 @@
-## [tool-bar-almighty](https://github.com/varemenos/atom-toolbar-almighty)
+## [tool-bar-almighty](https://github.com/varemenos/tool-bar-almighty)
 
 ![image](https://cloud.githubusercontent.com/assets/6136383/14066689/84f466a4-f48b-11e5-9a17-014564e903a5.png)
 
