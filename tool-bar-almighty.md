@@ -63,7 +63,7 @@
     type: 'button'
     tooltip: 'Split screen - Vertically'
     callback: 'pane:split-down'
-    icon: 'columns fa-rotate-270'
+    icon: 'columns'
     iconset: 'fa'
   },
   {
